@@ -36,7 +36,7 @@ La cible principale est un utilisateur qui souhaite voir le comportement d’une
 
 1.   Des paramètres d’entré 
 
-Descriptions : Le programme doit pouvoir avoir des paramètres d’entrées qui vont définir la situation initiale du programme, ceux-ci sont la nourriture, le nombre de fourmis, le nombres de colonies et la quantité de nourriture qui va arriver chaque jour. 
+Descriptions : Le programme doit être capable de recevoir des paramètres d'entrée pour définir la situation initiale. Ces paramètres incluent la quantité de nourriture initiale dans l'environnement, le nombre de colonies, le nombre de fourmis par colonie, et la quantité de nourriture qui sera introduite chaque jour.
 
 Importance : haute 
 
@@ -44,39 +44,64 @@ Importance : haute
 
 2.   Des statistiques 
 
-Descriptions : Lorsque le programme tourne, nous devons avoir une interface graphique qui nous permet d’avoir tous les statistiques qui nous permettent de visualiser l’évolution des/de la fourmilière en temps réelle. Ces statistiques comporteront le nombre de fourmis vivante, la nourriture qu’il reste, à quel jour nous sommes, le nombre de fourmis morte et le nombre de fourmis depuis le début. Toutes ces statistiques auront une flèche le long pour signifier si la valeur à augmenter ou diminuer. 
+Descriptions : Lorsque le programme est en cours d'exécution, une interface sera présente pour afficher en temps réel toutes les statistiques relatives à l'évolution de la fourmilière.  
+Ces statistiques seront ventilées par colonies et comprendront : le nombre de fourmis vivantes/mortes/total par colonie, le nombre d'ouvrières par colonie, le nombre de soldates par colonie, la quantité de nourriture en réserve dans la fourmilière, avec une indication entre parenthèses du taux de consommation quotidienne en moyenne, le nombre de larves par colonie et le nombre de fourmis mortes par colonie. 
+De plus, ces statistiques globales seront affichées : la quantité totale de nourriture restante, le jour en cours et le nombre total de fourmis depuis le début (incluant les mortes et les vivantes). 
+Toutes ces statistiques seront accompagnées d'une flèche indiquant si la valeur augmente ou diminue. 
+
+Importance : haute 
+
+ 
+3.   Plusieurs types de fourmis   
+L'un des choix cruciaux lors de la création des fourmilières concerne la sélection du type de fourmis. Il est essentiel de pouvoir choisir parmi tous les types de fourmis disponibles, en tenant compte de leurs caractéristiques, car cela aura un impact significatif sur le déroulement du programme. 
+Importance : haute
+
+4.   Hiérarchie d’une fourmilière  
+
+Descriptions : Chaque fourmilière comportera quarts types de fourmis distincts dans sa colonie : 
+
+- Les ouvrières : Les ouvrières se déplacent à l'intérieur et à l'extérieur de la fourmilière, creusent des galeries, cherchent de la nourriture et la transportent à l'intérieur de la fourmilière.(La durée de vie d'une ouvrière dépend de son type de fourmis.) 
+
+- Les soldats : Les soldats sont principalement chargés de la défense de la fourmilière contre d'autres insectes ou fourmilières. Ils passent la majorité de leur temps à l'intérieur de la fourmilière, ils peuvent également effectuer des sorties occasionnelles à l'extérieur. Leur principal rôle est de surveiller l'entrée pour empêcher toute intrusion. (La durée de vie d'un soldat dépend de son type de fourmis.) 
+
+- La reine : La reine est responsable de la ponte d'œufs à un rythme dépendant de son type de fourmis. En cas de décès de la reine, la colonie sera privée de nouvelles larves et sera vouée à périr. (La durée de vie d'une reine dépend de son type de fourmis.) 
+
+- Les larves : Les larves sont stockées dans une zone spécifique à l'intérieur de la fourmilière. Elles sont essentielles pour la reproduction des fourmis et éclosent après un certain nombre de jours, qui varie en fonction de leur type de fourmis 
+
+Importance : haute  
+
+5.    Une interface 
+Descriptions : Lors du lancement du programme, une fenêtre s'ouvrira en plein écran, affichant une interface graphique représentant la ou les fourmilières en 2D. Sur cette interface graphique, les fourmis seront visibles en train de se déplacer et de construire leurs galeries. L'écran comportera des zones distinctes pour la reine, la nourriture, et les larves. En cas de plusieurs fourmilières, l'écran se divisera automatiquement en parts égales en fonction du nombre de fourmilières. Les tailles des fourmis seront : 
+
+- Une ouvrière aura la taille de 1/1000eme de l’espace réserver à la fourmilière sur l’écran.
+- Un soldat aura la taille de 2/1000eme de l’espace réserver à la fourmilière sur l’écran.
+- Une reine aura la taille de 5/1000eme de l’espace réserver à la fourmilière sur l’écran.
+- Les larves auront la taille de 0.5/1000eme de l’espace réserver à la fourmilière sur l’écran.
+- Les galeries auront la taille de 5/1000eme de l’espace réserver à la fourmilière sur l’écran.
+
+Importance : moyenne 
+
+6.   Une notion de temps 
+
+Descriptions : Le temps est une notion cruciale dans notre programme, car il peut être accéléré, ralenti, voire complètement arrêté. Le temps est mesuré en jours, et à chaque nouveau jour, la colonie mettra à jour le nombre de fourmis vivantes et la quantité de nourriture disponible.
 
 Importance : haute 
 
  
 
-3.   Une interface 
+7.   Une notion de temps 
 
-Descriptions : Lors du lancement du programme, une fenêtre s’ouvrira avec une Interface graphitique qui représentera la/les fourmilières en 2D. Sur cette interface graphique nous devons voir les fourmis se balader et construire leurs galeries. 
+Descriptions : Le temps est une notion cruciale dans notre programme, car il peut être accéléré, ralenti, voire complètement arrêté. Le temps est mesuré en jours, et à chaque nouveau jour, la colonie mettra à jour le nombre de fourmis vivantes et la quantité de nourriture disponible. 
 
-Importance : moyenne  
-
- 
-
-4.   Plusieurs types de fourmis 
-
-Descriptions : Un des choix importants sur la création des fourmilières est le choix du type de fourmis, nous devons avoir le choix de choisir parmi tous les types de fourmis et leurs caractéristiques qui impacterons le cours du programme avec ceux-ci.  
-
-Importance : faible 
+Descriptions : haute 
 
  
 
-5.   Une notion de temps 
+6.   Des interactions entre les fourmis 
 
-Descriptions : Le temps est une notion importante dans notre programme, il peut être accélérer où ralentis jusqu'à un arrêt total. Celui-ci sera compter en journée et à chaque jour passé, la colonie se mettra à jours avec son nombre de fourmis vivant, la nourriture disponible 
+Descriptions : Une intelligence artificielle (IA) sera utilisée dans le but de contrôler les interactions des fourmis avec leur environnement. Cette IA permettra à la fourmilière de se développer de manière autonome en définissant ses propres actions. L'IA sera préalablement entraînée pour gérer une fourmilière. Chaque nouvelle fourmilière créée aura initialement la même IA, mais évoluera ensuite de manière unique dans chaque fourmilière. L'IA précisera les actions que chaque fourmi doit entreprendre en fonction de ce qu'elle estime être la meilleure décision. 
 
-Descriptions : Importance : haute 
-
- 
-
-6.   Des interactions 
-
-Descriptions : Une IA sera utilisée dans l'objectif de contrôler les interactions avec les autres fourmis, celle-ci va permettre à la fourmilière de se développer tout seul et de définir ses propres actions. Ceci va permettre à chaque simulation d’être unique et avoir des résultats beaucoup plus proches de la réalité lors de multitude test avec les mêmes données d’entrées 
+L'implémentation de cette IA rendra chaque simulation unique et produira des résultats beaucoup plus proches de la réalité grâce à un programme non déterministe. Cela permettra, lors de multiples tests avec les mêmes données d'entrée, d'obtenir une moyenne de résultats plus fiables. 
 
 Importance : faible 
 
@@ -84,15 +109,16 @@ Importance : faible
 
 7.   Des interactions 
 
-Descriptions : Une des spécificités de ce programme est que l’on peut impacter la simulation en temps réel, cela veut dire qu’à tout moment nous pouvons décider de modifier les valeurs actuelles comme la quantité de nourriture disponibles le nombre de fourmis vivant, le nombre de colonie et la survie de la reine. 
+Descriptions : Une des caractéristiques distinctives de ce programme est sa capacité à permettre des modifications en temps réel de la simulation. Cela signifie qu'à tout moment, nous pouvons décider de modifier les valeurs actuelles, telles que la quantité de nourriture disponible, le nombre de fourmis vivantes, le nombre de colonies, et même la survie de la reine. Ces interactions se feront en utilisant des touches préalablement définies sur le clavier. 
 
 Importance : moyenne 
 
  
 
-8.   Un synthème de combat combats 
+8.   Un système de combat combats 
 
-Descriptions : Due à un programme qui peut accueillir plusieurs colonies, ceci implique que lors de leur rencontre elles pourront se battre entre elles jusqu'à ce que mort s’en suive. 
+Descriptions : En raison de la possibilité d'accueillir plusieurs colonies dans le programme, il est possible que lors de leurs rencontres, elles se livrent à des combats jusqu'à la mort. Plus précisément, l'IA implantée dans chaque fourmilière sera en mesure de décider, en fonction de l'état de sa propre colonie et de celle de l'adversaire, si elle doit attaquer avec ses soldats. Le résultat du combat est déterminé par le hasard, mais il est fortement influencé par les caractéristiques de chaque type de fourmi et le nombre de soldats présents aux alentours. 
+Bien entendu, une IA peut également ordonner à ses soldats d'arrêter l'attaque et de retourner à la fourmilière 
 
 Importance : moyenne 
 
@@ -116,13 +142,13 @@ Et donc hormis le budget prévu pour les salaires est en réalité les seuls co�
 
 ##     Gestion de projet  
 
-Ce programme sera développé par 3 personnes : Maxime Malpica Arana, Aloïs Charlier et Gaëtan Carbonnelle sous forme de sprint toutes les semaines, avec des points d'avancement réguliers avec le client et la définition des objectifs à venir. 
+Ce programme sera développé par une équipe de trois personnes : Maxime Malpica Arana, Aloïs Charlier et Gaëtan Carbonnelle, en suivant une méthodologie de sprint hebdomadaire. L'équipe tiendra régulièrement des réunions de suivi avec le client pour définir les objectifs à venir et faire le point sur l'avancement du projet 
 
  
 
 ##     Validation du Project  
 
-Dans le but de valider le projet à son produit final, celui-ci doit contenir toutes les fonctionnalités ci-dessus. De nouvelles petites fonctionnalités sont bien sur enviable sauf en cas d’ajout trop conséquent de celles-ci sans temps de travail supplémentaire/budget ou la suppression d’autres. Le produit fini doit aussi être facile d’utilisation par le commun des mortels.  
+Pour la validation du projet jusqu'à son produit final, il est essentiel que toutes les fonctionnalités mentionnées précédemment soient intégrées. De plus, l'ajout de nouvelles fonctionnalités plus petites est envisageable, mais il doit être effectué de manière réfléchie pour éviter une surcharge du travail au programmeur ou des dépassements de budget. Le produit final doit également être conçu de manière à être convivial, afin que le commun des mortels puisse l'utiliser aisément.  
 
  
 
