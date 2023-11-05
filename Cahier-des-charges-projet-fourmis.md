@@ -52,8 +52,9 @@ Toutes ces statistiques seront accompagnées d'une flèche indiquant si la valeu
 Importance : haute 
 
  
-3.   Plusieurs types de fourmis   
-L'un des choix cruciaux lors de la création des fourmilières concerne la sélection du type de fourmis. Il est essentiel de pouvoir choisir parmi tous les types de fourmis disponibles, en tenant compte de leurs caractéristiques, car cela aura un impact significatif sur le déroulement du programme. 
+3.   Plusieurs types de fourmis
+
+Descriptions : L'un des choix cruciaux lors de la création des fourmilières concerne la sélection du type de fourmis. Il est essentiel de pouvoir choisir parmi tous les types de fourmis disponibles, en tenant compte de leurs caractéristiques, car cela aura un impact significatif sur le déroulement du programme. 
 Importance : haute
 
 4.   Hiérarchie d’une fourmilière  
@@ -71,8 +72,8 @@ Descriptions : Chaque fourmilière comportera quarts types de fourmis distincts 
 Importance : haute  
 
 5.    Une interface 
-Descriptions : Lors du lancement du programme, une fenêtre s'ouvrira en plein écran, affichant une interface graphique représentant la ou les fourmilières en 2D. Sur cette interface graphique, les fourmis seront visibles en train de se déplacer et de construire leurs galeries. L'écran comportera des zones distinctes pour la reine, la nourriture, et les larves. En cas de plusieurs fourmilières, l'écran se divisera automatiquement en parts égales en fonction du nombre de fourmilières. Les tailles des fourmis seront : 
 
+Descriptions : Lors du lancement du programme, une fenêtre s'ouvrira en plein écran, affichant une interface graphique représentant la ou les fourmilières en 2D. Sur cette interface graphique, les fourmis seront visibles en train de se déplacer et de construire leurs galeries. L'écran comportera des zones distinctes pour la reine, la nourriture, et les larves. En cas de plusieurs fourmilières, l'écran se divisera automatiquement en parts égales en fonction du nombre de fourmilières. Les tailles des fourmis seront : 
 - Une ouvrière aura la taille de 1/1000eme de l’espace réserver à la fourmilière sur l’écran.
 - Un soldat aura la taille de 2/1000eme de l’espace réserver à la fourmilière sur l’écran.
 - Une reine aura la taille de 5/1000eme de l’espace réserver à la fourmilière sur l’écran.
@@ -86,18 +87,8 @@ Importance : moyenne
 Descriptions : Le temps est une notion cruciale dans notre programme, car il peut être accéléré, ralenti, voire complètement arrêté. Le temps est mesuré en jours, et à chaque nouveau jour, la colonie mettra à jour le nombre de fourmis vivantes et la quantité de nourriture disponible.
 
 Importance : haute 
-
  
-
-7.   Une notion de temps 
-
-Descriptions : Le temps est une notion cruciale dans notre programme, car il peut être accéléré, ralenti, voire complètement arrêté. Le temps est mesuré en jours, et à chaque nouveau jour, la colonie mettra à jour le nombre de fourmis vivantes et la quantité de nourriture disponible. 
-
-Descriptions : haute 
-
- 
-
-6.   Des interactions entre les fourmis 
+7.   Des interactions entre les fourmis 
 
 Descriptions : Une intelligence artificielle (IA) sera utilisée dans le but de contrôler les interactions des fourmis avec leur environnement. Cette IA permettra à la fourmilière de se développer de manière autonome en définissant ses propres actions. L'IA sera préalablement entraînée pour gérer une fourmilière. Chaque nouvelle fourmilière créée aura initialement la même IA, mais évoluera ensuite de manière unique dans chaque fourmilière. L'IA précisera les actions que chaque fourmi doit entreprendre en fonction de ce qu'elle estime être la meilleure décision. 
 
@@ -107,7 +98,7 @@ Importance : faible
 
  
 
-7.   Des interactions 
+8.   Des interactions 
 
 Descriptions : Une des caractéristiques distinctives de ce programme est sa capacité à permettre des modifications en temps réel de la simulation. Cela signifie qu'à tout moment, nous pouvons décider de modifier les valeurs actuelles, telles que la quantité de nourriture disponible, le nombre de fourmis vivantes, le nombre de colonies, et même la survie de la reine. Ces interactions se feront en utilisant des touches préalablement définies sur le clavier. 
 
@@ -115,7 +106,7 @@ Importance : moyenne
 
  
 
-8.   Un système de combat combats 
+9.   Un système de combat combats 
 
 Descriptions : En raison de la possibilité d'accueillir plusieurs colonies dans le programme, il est possible que lors de leurs rencontres, elles se livrent à des combats jusqu'à la mort. Plus précisément, l'IA implantée dans chaque fourmilière sera en mesure de décider, en fonction de l'état de sa propre colonie et de celle de l'adversaire, si elle doit attaquer avec ses soldats. Le résultat du combat est déterminé par le hasard, mais il est fortement influencé par les caractéristiques de chaque type de fourmi et le nombre de soldats présents aux alentours. 
 Bien entendu, une IA peut également ordonner à ses soldats d'arrêter l'attaque et de retourner à la fourmilière 
