@@ -8,26 +8,23 @@ Par : Maxime Malpica Arana, Aloïs Charlier et Gaëtan Carbonnelle le 27/10/2023
 
 ##     Présentation du client 
 
-Le client est un musée spécifiquement dédié à la découverte et la compréhension des fourmis.  
+Le client est un musée spécifiquement dédié à la découverte et à la compréhension des fourmis. 
 
  
 
 ##     Contexte  
 
-Le client nous contacte car il souhaite ajouter de nouvelle fonctionnalité pour son musée. Il pense notamment embellir l’expérience de ses visiteurs et donc proposer un logiciel interactif permettant de simuler les comportements d’une fourmilière. 
-
+Le client nous contacte car il souhaite ajouter de nouvelles fonctionnalités pour son musée. Il pense notamment embellir l'expérience de ses visiteurs et donc proposer un logiciel interactif permettant de simuler les comportements d'une fourmilière. 
  
 
 ##     Objectif  
 
-L’objectif du projet est de proposé aux utilisateurs une manière de voir comment les fourmis vont se comporter selon un environnement défini par leurs propres soins. L’utilisateur utilisera donc une interface graphique intuitive afin de pouvoir interagir avec la fourmilière. 
+L'objectif du projet est de proposer aux utilisateurs une manière de voir comment les fourmis vont se comporter selon un environnement défini par leurs propres soins. L'utilisateur utilisera donc une interface graphique intuitive afin de pouvoir interagir avec la fourmilière. 
 
 ##     Cible / Utilisateurs   
 
-Les utilisateurs seront principalement les visiteurs du musée. C'est donc un public assez vaste en termes d’âge et d’aisance numérique. 
-
-La cible principale est un utilisateur qui souhaite voir le comportement d’une fourmilière en fonction de différent paramètre. 
-
+Les utilisateurs seront principalement les visiteurs du musée. C'est donc un public assez vaste en termes d’âge et d’aisance numérique.  
+La cible principale est un utilisateur qui souhaite observer le comportement d’une fourmilière en fonction de différents paramètres. 
  
 
 ##     Fonctionnalité  
@@ -117,18 +114,17 @@ Importance : moyenne
 
 ##     Contraintes  
 
-Contraintes techniques : Le logiciel doit être codé en python et doit être compatible pour une utilisation sur ordinateur. 
+Contraintes techniques : Le logiciel doit être codé en Python et doit être compatible pour une utilisation sur ordinateur. 
 
-Contraintes de temps : le MVP doit être disponible la semaine du 26 octobre 2023 et en ce qui concerne la réalisation du projet fini, nous avons convenu un délai de 18 semaines à partir 23 octobre 2023. 
+Contraintes de temps : le MVP doit être disponible la semaine du 26 octobre 2023, et en ce qui concerne la réalisation du projet fini, nous avons convenu d'un délai de 18 semaines à partir du 23 octobre 2023. 
 
  
 
 ##     Enveloppe budgétaire  
 
-Durant 18 semaines, tous les développer devront être rémunérer à la somme de 13€ par heure de travail. Nous avons prévu une durée de 20 heures de travail par semaine et donc un total 14 040€ concernant le budget des salaires. 
+Durant 18 semaines, tous les développeurs devront être rémunérés à la somme de 13€ par heure de travail. Nous avons prévu une durée de 20 heures de travail par semaine, ce qui totalise 14 040€ pour le budget des salaires.  
 
-Et donc hormis le budget prévu pour les salaires est en réalité les seuls coût a prévoir pour la confection de ce logiciels 
-
+Et donc, hormis le budget prévu pour les salaires, ce sont en réalité les seuls coûts à prévoir pour la conception de ce logiciel. 
  
 
 ##     Gestion de projet  
