@@ -33,7 +33,7 @@ La cible principale est un utilisateur qui souhaite observer le comportement d�
 
 1.   Des paramètres d’entré 
 
-Descriptions : Le programme doit être capable de recevoir des paramètres d'entrée pour définir la situation initiale. Ces paramètres incluent la quantité de nourriture initiale dans l'environnement, le nombre de colonies, le nombre de fourmis par colonies, et la quantité de nourriture qui sera introduite chaque jour.
+Descriptions : Le programme doit être capable de recevoir des paramètres d'entrée pour définir la situation initiale. Ces paramètres comprennent la quantité de nourriture initiale dans l'environnement, le nombre de colonies, le nombre de fourmis par colonies, et la quantité de nourriture qui sera introduite chaque jour.
 
 Importance : haute 
 
@@ -42,7 +42,7 @@ Importance : haute
 2.   Des statistiques 
 
 Descriptions : Lorsque le programme est en cours d'exécution, une interface sera présente pour afficher en temps réel toutes les statistiques relatives à l'évolution de la fourmilière.  
-Ces statistiques seront ventilées par colonies et comprendront : le nombre de fourmis vivantes/mortes/total par colonie, le nombre d'ouvrières par colonie, le nombre de soldates par colonie, la quantité de nourriture en réserve dans la fourmilière, avec une indication entre parenthèses du taux de consommation quotidienne en moyenne, le nombre de larves par colonie et le nombre de fourmis mortes par colonie. 
+Ces statistiques seront ventilées par colonies et comprendront : le nombre de fourmis vivantes/mortes/total par colonie, le nombre d'ouvrières par colonie, le nombre de soldats par colonie, la quantité de nourriture en réserve dans la fourmilière, avec une indication entre parenthèses du taux de consommation quotidienne en moyenne, le nombre de larves par colonie et le nombre de fourmis mortes par colonie. 
 De plus, ces statistiques globales seront affichées : la quantité totale de nourriture restante, le jour en cours et le nombre total de fourmis depuis le début (incluant les mortes et les vivantes). 
 Toutes ces statistiques seront accompagnées d'une flèche indiquant si la valeur augmente ou diminue. 
 
@@ -52,6 +52,7 @@ Importance : haute
 3.   Plusieurs types de fourmis
 
 Descriptions : L'un des choix cruciaux lors de la création des fourmilières concerne la sélection du type de fourmis. Il est essentiel de pouvoir choisir parmi tous les types de fourmis disponibles, en tenant compte de leurs caractéristiques, car cela aura un impact significatif sur le déroulement du programme. 
+
 Importance : haute
 
 4.   Hiérarchie d’une fourmilière  
@@ -87,7 +88,7 @@ Importance : haute
  
 7.   Des interactions entre les fourmis 
 
-Descriptions : Une intelligence artificielle (IA) sera utilisée dans le but de contrôler les interactions des fourmis avec leur environnement. Cette IA permettra à la fourmilière de se développer de manière autonome en définissant ses propres actions. L'IA sera préalablement entraînée pour gérer une fourmilière. Chaque nouvelle fourmilière crée aura initialement la même IA, mais évoluera ensuite de manière unique dans chaque fourmilière. L'IA précisera les actions que chaque fourmi doit entreprendre en fonction de ce qu'elle estime être la meilleure décision. 
+Descriptions : Une intelligence artificielle (IA) sera utilisée dans le but de contrôler les interactions des fourmis avec leur environnement. Cette IA permettra à la fourmilière de se développer de manière autonome en définissant ses propres actions. L'IA sera préalablement entraînée pour gérer une fourmilière. Chaque nouvelle fourmilière créée aura initialement la même IA, mais évoluera ensuite de manière unique dans chaque fourmilière. L'IA précisera les actions que chaque fourmi doit entreprendre en fonction de ce qu'elle estime être la meilleure décision. 
 
 L'implémentation de cette IA rendra chaque simulation unique et produira des résultats beaucoup plus proches de la réalité grâce à un programme non déterministe. Cela permettra, lors de multiples tests avec les mêmes données d'entrée, d'obtenir une moyenne de résultats plus fiables. 
 
@@ -103,7 +104,7 @@ Importance : moyenne
 
  
 
-9.   Un système de combat combats 
+9.   Un système de combats 
 
 Descriptions : En raison de la possibilité d'accueillir plusieurs colonies dans le programme, il est possible que lors de leurs rencontres, elles se livrent à des combats jusqu'à la mort. Plus précisément, l'IA implantée dans chaque fourmilière sera en mesure de décider, en fonction de l'état de sa propre colonie et de celle de l'adversaire, si elle doit attaquer avec ses soldats. Le résultat du combat est déterminé par le hasard, mais il est fortement influencé par les caractéristiques de chaque type de fourmi et le nombre de soldats présents aux alentours. 
 Bien entendu, une IA peut également ordonner à ses soldats d'arrêter l'attaque et de retourner à la fourmilière 
@@ -116,7 +117,7 @@ Importance : moyenne
 
 Contraintes techniques : Le logiciel doit être codé en Python et doit être compatible pour une utilisation sur ordinateur. 
 
-Contraintes de temps : le MVP doit être disponible le 10 octobre 2023, et en ce qui concerne la réalisation du projet fini, nous avons convenu d'un délai de 18 semaines à partir du 23 octobre 2023. 
+Contraintes de temps : le MVP doit être disponible la semaine du 26 octobre 2023, et en ce qui concerne la réalisation du projet fini, nous avons convenu d'un délai de 18 semaines à partir du 23 octobre 2023. 
 
  
 
