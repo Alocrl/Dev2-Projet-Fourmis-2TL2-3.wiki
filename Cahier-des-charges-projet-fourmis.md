@@ -116,7 +116,7 @@ Importance : moyenne
 
 Contraintes techniques : Le logiciel doit être codé en Python et doit être compatible pour une utilisation sur ordinateur. 
 
-Contraintes de temps : le MVP doit être disponible la semaine du 26 octobre 2023, et en ce qui concerne la réalisation du projet fini, nous avons convenu d'un délai de 18 semaines à partir du 23 octobre 2023. 
+Contraintes de temps : le MVP doit être disponible le 10 octobre 2023, et en ce qui concerne la réalisation du projet fini, nous avons convenu d'un délai de 18 semaines à partir du 23 octobre 2023. 
 
  
 
