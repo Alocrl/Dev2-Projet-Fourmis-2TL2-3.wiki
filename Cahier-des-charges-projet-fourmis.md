@@ -87,7 +87,7 @@ Importance : haute
  
 7.   Des interactions entre les fourmis 
 
-Descriptions : Une intelligence artificielle (IA) sera utilisée dans le but de contrôler les interactions des fourmis avec leur environnement. Cette IA permettra à la fourmilière de se développer de manière autonome en définissant ses propres actions. L'IA sera préalablement entraînée pour gérer une fourmilière. Chaque nouvelle fourmilière créée aura initialement la même IA, mais évoluera ensuite de manière unique dans chaque fourmilière. L'IA précisera les actions que chaque fourmi doit entreprendre en fonction de ce qu'elle estime être la meilleure décision. 
+Descriptions : Une intelligence artificielle (IA) sera utilisée dans le but de contrôler les interactions des fourmis avec leur environnement. Cette IA permettra à la fourmilière de se développer de manière autonome en définissant ses propres actions. L'IA sera préalablement entraînée pour gérer une fourmilière. Chaque nouvelle fourmilière crée aura initialement la même IA, mais évoluera ensuite de manière unique dans chaque fourmilière. L'IA précisera les actions que chaque fourmi doit entreprendre en fonction de ce qu'elle estime être la meilleure décision. 
 
 L'implémentation de cette IA rendra chaque simulation unique et produira des résultats beaucoup plus proches de la réalité grâce à un programme non déterministe. Cela permettra, lors de multiples tests avec les mêmes données d'entrée, d'obtenir une moyenne de résultats plus fiables. 
 
