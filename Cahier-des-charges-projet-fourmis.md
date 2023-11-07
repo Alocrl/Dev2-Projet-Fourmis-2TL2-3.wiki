@@ -142,8 +142,7 @@ Pour la validation du projet jusqu'à son produit final, il est essentiel que to
 
 ##     Prototype / MVP 
 
-Le prototype consistera en une simulation de fourmilière en ligne de commande en Python. L'utilisateur pourra observer l'évolution de la fourmilière en fonction du nombre de fourmis et de la quantité de nourriture attribuée sur un certain nombre de jours. L'initialisation de la fourmilière inclura le choix du nombre initial de fourmis, la quantité initiale de nourriture et le nombre de jour de la fourmilière. A la fin du programme, il indiquera le nombre de fourmis et la quantité de nourriture restante
-
+Le prototype consistera en une simulation de fourmilière en ligne de commande en Python. L'utilisateur pourra observer l'évolution de la fourmilière en fonction du nombre de fourmis et de la quantité de nourriture attribuée sur un certain nombre de jours. L'initialisation de la fourmilière inclura le choix du nombre initial de fourmis, la quantité initiale de nourriture et le nombre de jour de la fourmilière. Le programme affichera les données de chaques jours écoulés et fera un compte rendu du nombre de fourmis et de nourriture restantes à la fin de la période demandée.
  
 
  
