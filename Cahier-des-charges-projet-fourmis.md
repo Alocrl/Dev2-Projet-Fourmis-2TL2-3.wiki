@@ -5,6 +5,9 @@
 Par : Maxime Malpica Arana, Aloïs Charlier et Gaëtan Carbonnelle le 07/11/2023
 
  
+##     Introduction
+
+Un musée a récemment contacté notre équipe pour enrichir l'expérience de ses visiteurs. Cette nouvelle expérience consiste en une interaction fascinante avec une fourmilière. Les visiteurs auront le privilège de choisir la situation initiale de la fourmilière, puis d'observer et étudier son évolution au fil du temps. Cette expérience promet d'être éducative et captivante, offrant aux visiteurs un regard unique sur le monde des fourmis..
 
 ##     Présentation du client 
 
