@@ -33,7 +33,7 @@ La cible principale est un utilisateur qui souhaite observer le comportement d�
 
 1.   Des paramètres d’entré 
 
-Descriptions : Le programme doit être capable de recevoir des paramètres d'entrée pour définir la situation initiale. Ces paramètres incluent la quantité de nourriture initiale dans l'environnement, le nombre de colonies, le nombre de fourmis par colonie, et la quantité de nourriture qui sera introduite chaque jour.
+Descriptions : Le programme doit être capable de recevoir des paramètres d'entrée pour définir la situation initiale. Ces paramètres incluent la quantité de nourriture initiale dans l'environnement, le nombre de colonies, le nombre de fourmis par colonies, et la quantité de nourriture qui sera introduite chaque jour.
 
 Importance : haute 
 
@@ -56,7 +56,7 @@ Importance : haute
 
 4.   Hiérarchie d’une fourmilière  
 
-Descriptions : Chaque fourmilière comportera quarts types de fourmis distincts dans sa colonie : 
+Descriptions : Chaque fourmilière comportera quatres types de fourmis distincts dans sa colonie : 
 
 - Les ouvrières : Les ouvrières se déplacent à l'intérieur et à l'extérieur de la fourmilière, creusent des galeries, cherchent de la nourriture et la transportent à l'intérieur de la fourmilière.(La durée de vie d'une ouvrière dépend de son type de fourmis.) 
 
