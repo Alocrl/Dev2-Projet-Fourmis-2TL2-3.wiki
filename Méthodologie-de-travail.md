@@ -1,0 +1,23 @@
+Lors de notre projet, on a mis en place une méthode de travail bien huilée qui a vraiment porté ses fruits. Ça a été un vrai travail d'équipe, et voici comment on s'y est pris :
+
+**1. On a fixé nos objectifs ensemble :**
+
+D'abord, on a tous mis nos idées sur la table pour définir clairement ce qu'on voulait accomplir. C'était important que tout le monde soit sur la même longueur d'onde dès le départ.
+
+**2. On a distribué les tâches :**
+
+Chacun de nous avait un rôle bien défini. On s'est réparti les tâches en fonction de nos compétences et de nos points forts. Ça nous a permis de travailler efficacement et d'utiliser au mieux nos talents individuels.
+
+**3. La planification :**
+
+On a élaboré un calendrier avec des deadlines précises pour chaques étapes du projet. Cela nous a vraiment aidés à rester sur la bonne voie. Mais on était flexibles aussi car ce n'est pas toujours facile de travailler sur le code qu'une autre personne à écris.
+
+**4. On a communiqué un max :**
+
+La communication, c'était la clé. Tous les mercredis, nous avions une réunions sur discord afin de nous tenir au courant de l'avancement de chacun, on a tout fait pour rester connectés. Personne n'était laissé dans le flou, et on pouvait poser des questions ou soulever des problèmes à tout moment.
+
+**5. On a gardé un œil sur notre avancée :**
+
+On avait mis en place des points de contrôle réguliers. Ça nous permettait de voir si on était dans les temps et si tout se passait comme prévu. Si jamais quelque chose coinçait, on pouvait réagir rapidement.
+
+Après chaque étape, on prenait le temps de regarder en arrière. On analysait ce qui avait marché, ce qui pouvait être amélioré. C'était une attitude d'apprentissage continu qui nous a permis de grandir en tant que groupe.
