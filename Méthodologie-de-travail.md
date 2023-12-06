@@ -1,4 +1,4 @@
-Lors de notre projet, on a mis en place une méthode de travail bien huilée qui a vraiment porté ses fruits. Ça a été un vrai travail d'équipe, et voici comment on s'y est pris :
+Lors de notre projet, on a mis en place une méthode de travail bien qui a vraiment porté ses fruits. Ça a été un vrai travail d'équipe, et voici comment on s'y est pris :
 
 **1. On a fixé nos objectifs ensemble :**
 
