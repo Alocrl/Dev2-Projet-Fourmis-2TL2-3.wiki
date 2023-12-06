@@ -26,7 +26,7 @@ Personnellement, j'ai beaucoup apprécié la dynamique au sein du groupe et l'or
 
 **7. Avis personnel (Aloïs) :**
 
-...
+L'expérience de travail en groupe a été très positive. La dynamique et l'organisation étaient excellentes, avec des réunions chaques semaines régulières pour discuter des plans de programmation et clarifier les points avant les présentations. L'engagement de chacun à favorisé une collaboration efficace, et l'adoption d'un planning avec des deadlines a contribué à maintenir un progrès constant. En résumé, la combinaison d'une dynamique de groupe solide, d'une organisation méthodique et d'une communication ouverte a permis à notre groupe d'évoluer facilement vers notre objectif commun initial.
 
 **8. Avis personnel (Maxime) :**
 
