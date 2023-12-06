@@ -1,0 +1,7 @@
+Voila les compétence que nous voulons valider et le lien vers les informations.
+
+- agile-2 (user stories) : Nous avons refait un nouveau tableau de user stories avec les fonctionnalités que le client veut avoir: [ici](https://trello.com/b/7NAXwY6C/dev2-projet-fourmis-2tl2-3-v2) et voila l'ancien : [ici](https://trello.com/b/83ttQBCL/dev2-projet-fourmis-2tl2-3)
+- agile-3 (incrémentation fonctionnelles) : Voila le document reprenant les incrémentation fonctionnelles que nous avons eu au cours de la programmation, en cas de rencontre avec le client on autais pu lui les montrer :  [ici](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/wiki/It%C3%A9rations-incr%C3%A9mentales)
+- agile-4 (interaction client) : Voila le document résumant nos interaction avec le client : [ici](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/wiki/Interaction-avec-le-client)
+- agile-5 (méthodologie de travail) : Voila le document avec notre méthodologie de travail et l'avis de chacun sur notre travail de groupe : [ici](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/wiki/M%C3%A9thodologie-de-travail)
+- Devops-3 (utilisation de GitHub) : pour notre projt, nous avons utiliser GitHub et ses branches pour implémenter chacun ses 5 méthodes. Pour ensuite les merger au main qui contient notre programme final.
