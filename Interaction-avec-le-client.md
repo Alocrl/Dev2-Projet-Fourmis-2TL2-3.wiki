@@ -2,10 +2,10 @@
 Au début de ce projet, nous avons eu un rendez-vous avec le client dans le but qu'il nous présente son projet ainsi que les fonctionnalités qu'il souhaiterait y inclure. Pendant cette réunion, nous avons eu l'opportunité de poser nos questions et d'exprimer nos préoccupations. Le client nous a également expliqué le fonctionnement d'une fourmilière afin que nous, programmeurs, puissions acquérir une meilleure connaissance de ce domaine avant de commencer notre travail. À la suite de cette rencontre, nous avons entamé la rédaction du cahier des charges pour nous assurer que notre compréhension correspondait bien à ce que le client désirait.
 
 
-## Présentation du cahier des charges (15/10/2024)
+## Présentation du cahier des charges V1 (18/10/2024)
 Après un certain temps, nous avons rédigé notre cahier des charges résumant le projet et ses fonctionnalités demandées par le client. Lors de la présentation de notre première itération du cahier des charges, le client nous a demandé de clarifier les fonctionnalités qui n'étaient pas suffisamment explicites, afin de s'assurer que nous comprendrions bien ses attentes.
 
-## Présentation du cahier des charges (6/11/2024)
+## Présentation du cahier des charges Final(1/11/2024)
 Suite à la première présentation du cahier des charges, nous avons retravaillé les points sur lesquels le client avait des doutes concernant notre compréhension. Cette deuxième version lui a convenu, et il l'a validée, nous proposant ensuite de commencer à programmer le projet en utilisant le MVP.
 
 ## Présentation du MVP (9/11/2024)
