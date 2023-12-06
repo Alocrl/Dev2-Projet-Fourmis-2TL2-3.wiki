@@ -20,4 +20,16 @@ La communication, c'était la clé. Tous les mercredis, nous avions une réunion
 
 On avait mis en place des points de contrôle réguliers. Ça nous permettait de voir si on était dans les temps et si tout se passait comme prévu. Si jamais quelque chose coinçait, on pouvait réagir rapidement.
 
+**6. Avis personnel (Gaëtan) :**
+
+...
+
+**7. Avis personnel (Aloïs) :**
+
+...
+
+**8. Avis personnel (Maxime) :**
+
+...
+
 Après chaque étape, on prenait le temps de regarder en arrière. On analysait ce qui avait marché, ce qui pouvait être amélioré. C'était une attitude d'apprentissage continu qui nous a permis de grandir en tant que groupe.
