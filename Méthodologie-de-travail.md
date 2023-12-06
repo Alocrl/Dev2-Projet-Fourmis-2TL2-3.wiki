@@ -30,6 +30,6 @@ Personnellement, j'ai beaucoup apprécié la dynamique au sein du groupe et l'or
 
 **8. Avis personnel (Maxime) :**
 
-...
+Dès le début du projet, tout le groupe s'est automatiquement investi, ce qui a permis de développer une bonne dynamique de travail. Nous avons tous suivi un planning sous forme de deadlines, ce qui a permis à chacun de suivre l'avancement du projet. Je suis satisfait du travail fourni par le groupe.
 
 Après chaque étape, on prenait le temps de regarder en arrière. On analysait ce qui avait marché, ce qui pouvait être amélioré. C'était une attitude d'apprentissage continu qui nous a permis de grandir en tant que groupe.
