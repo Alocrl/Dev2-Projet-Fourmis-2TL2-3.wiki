@@ -22,7 +22,7 @@ On avait mis en place des points de contrôle réguliers. Ça nous permettait de
 
 **6. Avis personnel (Gaëtan) :**
 
-...
+Personnellement, j'ai beaucoup apprécié la dynamique au sein du groupe et l'organisation que nous avions. Nous nous retrouvions tous les jeudis lors des travaux pratiques pour discuter de nos plans de programmation pour la semaine suivante. Ensuite, nous nous retrouvions également la veille de la présentation pour clarifier ce que chacun avait accompli le jeudi, discuter des points à présenter à la professeure. Tout le monde était réactif, et nous échangions également pendant les pauses entre les cours si nous ressentions le besoin d'obtenir l'avis du groupe. En conclusion, tout le monde était très actif.
 
 **7. Avis personnel (Aloïs) :**
 
