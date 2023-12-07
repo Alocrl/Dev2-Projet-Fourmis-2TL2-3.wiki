@@ -28,12 +28,15 @@ _Pour le futur_, je voudrais commencer à utiliser plus rapidement et plus concr
 
 **7. Avis personnel (Aloïs) :**
 
-L'expérience de travail en groupe a été très positive. La dynamique et l'organisation étaient excellentes, avec des réunions chaques semaines régulières pour discuter des plans de programmation et clarifier les points avant les présentations. L'engagement de chacun à favorisé une collaboration efficace, et l'adoption d'un planning avec des deadlines a contribué à maintenir un progrès constant. En résumé, la combinaison d'une dynamique de groupe solide, d'une organisation méthodique et d'une communication ouverte a permis à notre groupe d'évoluer facilement vers notre objectif commun initial. Pour le futur, je pense que nous pourrions préciser le planning un peu plus tôt car au début, nous partions un peu dans tous les sens et le fait d'avoir fait un planning plus précis nous a un peu recadré. Nous pourrions aussi passer à 2 réunions par semaines mais un peu plus courtes pour avoir un point de vue plus régulier.
+L'expérience de travail en groupe a été très positive. La dynamique et l'organisation étaient excellentes, avec des réunions chaques semaines régulières pour discuter des plans de programmation et clarifier les points avant les présentations. L'engagement de chacun à favorisé une collaboration efficace, et l'adoption d'un planning avec des deadlines a contribué à maintenir un progrès constant. En résumé, la combinaison d'une dynamique de groupe solide, d'une organisation méthodique et d'une communication ouverte a permis à notre groupe d'évoluer facilement vers notre objectif commun initial. 
+_Pour le futur_, je pense que nous pourrions préciser le planning un peu plus tôt car au début, nous partions un peu dans tous les sens et le fait d'avoir fait un planning plus précis nous a un peu recadré. Nous pourrions aussi passer à 2 réunions par semaines mais un peu plus courtes pour avoir un point de vue plus régulier.
 
 **8. Avis personnel (Maxime) :**
 
 Dès le début du projet, tout le groupe s'est automatiquement investi, ce qui a permis de développer une bonne dynamique de travail. Nous avons tous suivi un planning sous forme de deadlines, ce qui a permis à chacun de suivre l'avancement du projet. Je suis satisfait du travail fourni par le groupe.
+_Pour le futur_, je pense que nous pourrions d'autant plus utiliser des fonctionalitées de Github comme les branch. Ce qui nous aurait permis de faciliter la gestion du code.
+
+
 
 Après chaque étape, on prenait le temps de regarder en arrière. On analysait ce qui avait marché, ce qui pouvait être amélioré. C'était une attitude d'apprentissage continu qui nous a permis de grandir en tant que groupe.
 
-_Pour le futur_, je pense que nous pourrions d'autant plus utiliser des fonctionalitées de Github comme les branch. Ce qui nous aurait permis de faciliter la gestion du code.
