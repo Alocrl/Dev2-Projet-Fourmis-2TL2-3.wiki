@@ -28,7 +28,7 @@ _Pour le futur_, je voudrais commencer à utiliser plus rapidement et plus concr
 
 **7. Avis personnel (Aloïs) :**
 
-L'expérience de travail en groupe a été très positive. La dynamique et l'organisation étaient excellentes, avec des réunions chaques semaines régulières pour discuter des plans de programmation et clarifier les points avant les présentations. L'engagement de chacun à favorisé une collaboration efficace, et l'adoption d'un planning avec des deadlines a contribué à maintenir un progrès constant. En résumé, la combinaison d'une dynamique de groupe solide, d'une organisation méthodique et d'une communication ouverte a permis à notre groupe d'évoluer facilement vers notre objectif commun initial.
+L'expérience de travail en groupe a été très positive. La dynamique et l'organisation étaient excellentes, avec des réunions chaques semaines régulières pour discuter des plans de programmation et clarifier les points avant les présentations. L'engagement de chacun à favorisé une collaboration efficace, et l'adoption d'un planning avec des deadlines a contribué à maintenir un progrès constant. En résumé, la combinaison d'une dynamique de groupe solide, d'une organisation méthodique et d'une communication ouverte a permis à notre groupe d'évoluer facilement vers notre objectif commun initial. Pour le futur, je pense que nous pourrions préciser le planning un peu plus tôt car au début, nous partions un peu dans tous les sens et le fait d'avoir fait un planning plus précis nous a un peu recadré. Nous pourrions aussi passer à 2 réunions par semaines mais un peu plus courtes pour avoir un point de vue plus régulier.
 
 **8. Avis personnel (Maxime) :**
 
