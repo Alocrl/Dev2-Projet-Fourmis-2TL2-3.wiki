@@ -5,5 +5,4 @@ Voici la liste des 5 méthodes concernant la class Food [ici](https://github.com
 4. all_storage_food(self)
 5. all_type_food(self)
 
-Toutes ces méthodes ont été créées car elles sont nécessaires au bon fonctionnement du code.
 
