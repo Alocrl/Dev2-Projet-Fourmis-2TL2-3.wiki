@@ -18,7 +18,7 @@ Concernant les tests effectués, ceux-ci sont réalisés avec unittest et covera
 
 Bilan des tests : J'ai obtenu un résultat global de 78%. Le pourcentage peut-être justifié notamment car il y a une fonctions et un fichier json externe à la class qui ne sont pas testées.
 
-![image](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/assets/147186523/642bba4d-54af-43ff-b631-ae0e2d70723b)
+![image](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/assets/147186523/08f302c2-29f4-4ae6-858c-e0bef74eac7c)
 
 
 Voici une vidéo qui présente ces tests : [ici]()
