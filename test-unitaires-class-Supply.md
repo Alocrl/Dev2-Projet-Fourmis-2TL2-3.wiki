@@ -1,6 +1,6 @@
-Voici une branch spécialement dédiée aux tests unitaires de la class Supply.
+Voici mes tests unitaires réalisés sur la class Supply.
 
-Voici un listing des méthodes de la class Suplly testé : 
+Voici un listing des méthodes de la class Supply testé : 
 - __init__
 - check_supply
 - del_food
