@@ -6,13 +6,13 @@
 Voici mes tests unitaires réalisés sur la class Supply du projet de groupe.
 
 Voici un listing des méthodes de la class Supply testé : 
-- __init__
+- init
 - check_supply
 - del_food
 - add_food
 - all_supply
 - all_type_in_supply
-- __str__
+- str
 
 Voici quelque lien menant vers les différents fichiers :
 - le fichier des tests unitaires [ici](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/blob/maxime_test_unitaire_class_Supply/tests/test_supply_generator.py)
