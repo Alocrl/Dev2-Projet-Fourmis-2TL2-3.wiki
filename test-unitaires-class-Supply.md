@@ -1,7 +1,7 @@
-Titre : Test Unitaire class Supply 
-Prénom : Maxime
-Nom : Malpica Arana
-Matricule : HE202259
+* Titre : Test Unitaire class Supply 
+* Prénom : Maxime
+* Nom : Malpica Arana
+* Matricule : HE202259
 
 Voici mes tests unitaires réalisés sur la class Supply du projet de groupe.
 
