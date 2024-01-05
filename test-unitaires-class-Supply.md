@@ -11,7 +11,7 @@ Voici un listing des méthodes de la class Supply testé :
 
 Vous pouvez y trouver :
 - le fichier de tests unitaires [ici](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/blob/maxime_test_unitaire_class_Supply/tests/test_supply_generator.py)
-- le fichier de tester contenant la classe Supply [ici](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/blob/maxime_test_unitaire_class_Supply/libs/supply_generator.py)
+- le fichier de tester contenant la class Supply [ici](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/blob/maxime_test_unitaire_class_Supply/libs/supply_generator.py)
 - le fichier Excel [ici](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/blob/maxime_test_unitaire_class_Supply/tests/tableau_test_supply_generator.xlsx)
 
 Concernant les tests effectués, ceux-ci sont réalisés avec unittest et coverage afin de pouvoir mesurer la couverture de code. 
