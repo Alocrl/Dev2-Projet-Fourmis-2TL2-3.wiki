@@ -1,4 +1,4 @@
-Voici mes tests unitaires réalisés sur la class Supply.
+Voici mes tests unitaires réalisés sur la class Supply du projet de groupe.
 
 Voici un listing des méthodes de la class Supply testé : 
 - __init__
