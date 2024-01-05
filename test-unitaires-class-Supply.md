@@ -16,7 +16,7 @@ Vous pouvez y trouver :
 
 Concernant les tests effectués, ceux-ci sont réalisés avec unittest et coverage afin de pouvoir mesurer la couverture de code. 
 
-Bilan des tests : J'ai obtenu un résultat global de 77%. Le pourcentage peut-être justifié notamment car il y a une fonctions et un fichier json externe à la class qui ne sont pas testées.
+Bilan des tests : J'ai obtenu un résultat global de 78%. Le pourcentage peut-être justifié notamment car il y a une fonctions et un fichier json externe à la class qui ne sont pas testées.
 
 ![image](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/assets/147186523/642bba4d-54af-43ff-b631-ae0e2d70723b)
 
