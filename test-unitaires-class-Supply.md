@@ -22,7 +22,7 @@ Voici quelque lien menant vers les différents fichiers :
 Concernant les tests effectués, ceux-ci sont réalisés avec unittest et coverage afin de pouvoir mesurer la couverture de code. 
 
 Bilan des tests : J'ai obtenu un résultat global de 81%. Le pourcentage peut-être justifié notamment car il y a une fonctions et l'ajout d'un fichier json externe à la class Supply qui ne sont pas testées.
-J'ai dû aussi traiter différents cas aléatoires, notamment avec la méthode add_food. Celle-ci prend en paramètre un nombre d'aliments à ajouter et choisit ensuite aléatoirement les aliments à ajouter (cela peut même être un aliment déjà dans la class). Donc, pour tester cette classe, j'ai utilisé un assertNotEqual qui compare la class avant la méthode et après l'utilisation de la méthode. Si celles-ci sont différentes, alors c'est que l'ajout a bien été effectué.
+J'ai dû aussi traiter différents cas aléatoires, notamment avec la méthode add_food. Celle-ci prend en paramètre un nombre d'aliments à ajouter et choisit ensuite aléatoirement les aliments à ajouter (cela peut même être un aliment déjà dans la class). Donc, pour tester cette class, j'ai utilisé un assertNotEqual qui compare la class avant l'utilisation de la méthode et après. Si celles-ci sont différentes, alors c'est que l'ajout a bien été effectué.
 
 ![image](https://github.com/Alocrl/Dev2-Projet-Fourmis-2TL2-3/assets/147186523/8cdc6e38-09c4-43d0-80a2-3f62f14955b0)
 
